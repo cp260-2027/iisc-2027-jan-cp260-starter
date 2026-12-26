@@ -1,4 +1,4 @@
-# My course
+# Robotic Perception
 
 > **Instructor:** this is the AI-TA starter template. AI-TA copies it into your course's GitHub organisation as `<prefix>-starter` (*Course → Settings → GitHub → Create the starter repository*), and each student gets a private copy of that. Before students make their copies:
 > 1. Add your course's packages to `environment.yml`. It is the course's only environment file: you and your TAs build your environment from it too. AI-TA has already put the course's name and kernel name into this README and `environment.yml`; if you copied this template by hand, change the placeholder names (the title, and the environment name in section 3) yourself.
@@ -55,8 +55,8 @@ In the repository's folder:
 
 ```bash
 conda env create -f environment.yml
-conda activate mycourse
-python -m ipykernel install --user --name mycourse --display-name "My course"
+conda activate cp260-2027
+python -m ipykernel install --user --name cp260-2027 --display-name "Robotic Perception"
 nbstripout --install
 ```
 
@@ -69,7 +69,7 @@ Every time you work on the course:
 
 ```bash
 cd <your-repository>
-conda activate mycourse
+conda activate cp260-2027
 jupyter lab
 ```
 
@@ -81,9 +81,9 @@ The environment includes the AI-TA panel for JupyterLab. Download a lab notebook
 2. **Ask** about the question you are working on. The panel follows the cell you are in, and the tutor sees your current answer. It gives hints, not answers.
 3. **Submit** from the panel when you are done. Your grade and feedback appear in the panel once they are released. Submitting is the only way to hand in a lab: committing to GitHub doesn't submit anything.
 
-If the panel says it needs a newer version: `conda activate mycourse`, then `pip install -U jupyterlab-aita`, and restart JupyterLab.
+If the panel says it needs a newer version: `conda activate cp260-2027`, then `pip install -U jupyterlab-aita`, and restart JupyterLab.
 
-**VS Code instead of JupyterLab.** Install the **Python** and **Jupyter** extensions, open your repository folder, and choose the `mycourse` environment as the notebook's kernel. For the tutor, add a cell at the top of a lab and run `import aita; aita.panel()`. Save (Ctrl+S, or Cmd+S) before you ask: it reads the saved notebook.
+**VS Code instead of JupyterLab.** Install the **Python** and **Jupyter** extensions, open your repository folder, and choose the `cp260-2027` environment as the notebook's kernel. For the tutor, add a cell at the top of a lab and run `import aita; aita.panel()`. Save (Ctrl+S, or Cmd+S) before you ask: it reads the saved notebook.
 
 ## 6. Saving your work
 
@@ -117,4 +117,4 @@ Your repository is a copy of the course's starter, not linked to it, so `git pul
 - `Found conflicts!` or `UnsatisfiableError`: the `conda` you are running is probably not Miniforge's. Run `conda info`: *base environment* should be a `miniforge3` folder. If not, install Miniforge as in section 1, open a new terminal, and try again.
 - `CondaValueError: prefix already exists`: the environment is already there. Bring it up to date with `conda env update -f environment.yml --prune`.
 - `git clone` or `git push` says *repository not found*, though you can open your repository on GitHub: Git is using a GitHub login your laptop saved earlier for another account (on a Mac, in the keychain). Run `gh auth setup-git`, then forget the old login with `printf "protocol=https\nhost=github.com\n\n" | git credential reject`, and try again.
-- If a notebook says *Kernel not found*, choose **My course**. If it isn't listed, run the `ipykernel` line from section 3 again.
+- If a notebook says *Kernel not found*, choose **Robotic Perception**. If it isn't listed, run the `ipykernel` line from section 3 again.
