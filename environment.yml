@@ -1,8 +1,8 @@
 # The course environment. Create it from the repository's top folder:
 #
 #     conda env create -f environment.yml
-#     conda activate mycourse
-#     python -m ipykernel install --user --name mycourse --display-name "My course"
+#     conda activate cp260-2027
+#     python -m ipykernel install --user --name cp260-2027 --display-name "Robotic Perception"
 #
 # After changing this file:  conda env update -f environment.yml --prune
 #
@@ -10,7 +10,7 @@
 # course's kernel name here and in README.md (from Course -> Settings ->
 # Python environment). Add the course's packages below. This is the course's
 # only environment file: the staff build their environment from it too.
-name: mycourse
+name: cp260-2027
 channels:
   - conda-forge
   - nodefaults
