@@ -36,6 +36,4 @@ dependencies:
   - pytest
 
   - pip:
-      - jupyterlab-aita>=0.2.0  # the AI-TA tutor panel (right sidebar)
-      - -e .                    # your own package, src/course_kit
-      - ./course-settings       # JupyterLab settings for the course (see the folder)
+      - jupyterlab-aita>=0.2.0  # the Kriyadhya tutor panel (right sidebar)
