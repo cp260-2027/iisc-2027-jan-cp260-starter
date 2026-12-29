@@ -56,10 +56,12 @@ In the repository's folder:
 ```bash
 conda env create -f environment.yml
 conda activate cp260-2027
+pip install -e . ./course-settings
 python -m ipykernel install --user --name cp260-2027 --display-name "Robotic Perception"
 nbstripout --install
 ```
 
+- The `pip install` line installs your own package (`src/course_kit`, so labs can `import course_kit`) and the course's JupyterLab settings.
 - The `ipykernel` line registers the environment as a kernel. Course notebooks ask for it by that name, so they run in this environment.
 - `nbstripout --install` keeps notebook outputs (plots, printed data) out of your commits, so your history stays readable.
 
