@@ -6,10 +6,9 @@
 #
 # After changing this file:  conda env update -f environment.yml --prune
 #
-# Instructor: when AI-TA makes your starter from this template, it puts the
-# course's kernel name here and in README.md (from Course -> Settings ->
-# Python environment). Add the course's packages below. This is the course's
-# only environment file: the staff build their environment from it too.
+# This is the course's only environment file: the staff build their
+# environment from it too. Kriyadhya copies it into the starter and every
+# student's repository when it changes here.
 name: cp260-2027
 channels:
   - conda-forge
@@ -22,18 +21,34 @@ dependencies:
   - jupyterlab>=4.5,<5
   - ipykernel
   - ipywidgets
+  - ipympl              # interactive plots: %matplotlib widget
   - jupyterlab-git      # the Git panel in JupyterLab
   - nbstripout          # keeps notebook outputs out of commits
+  - jupytext            # pair a notebook with a .py file: readable diffs, easy moves to src/
   - git
   - gh                  # GitHub sign-in from the terminal: gh auth login
 
-  # The course's libraries
+  # Numerical work, signals and learning
   - numpy
+  - scipy
   - pandas
   - matplotlib
+  - scikit-learn
+  - filterpy>=1.4.5     # Kalman and other Bayesian filters
 
-  # Testing, for your own package in src/
+  # Images and video
+  - scikit-image
+  - imageio
+
+  # Talking to the phone
+  - requests
+  - websocket-client  # SensorServer streams over a WebSocket
+
+  # Testing and code quality, for your own package in src/
   - pytest
+  - ruff
 
   - pip:
-      - jupyterlab-aita>=0.2.0  # the Kriyadhya tutor panel (right sidebar)
+      - opencv-python-headless>=4.10
+      - open3d>=0.19,<0.21     # point clouds and 3D geometry
+      - jupyterlab-aita>=0.4.1  # the Kriyadhya tutor panel (right sidebar)
